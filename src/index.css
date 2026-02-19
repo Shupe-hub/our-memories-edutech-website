@@ -1,0 +1,88 @@
+/* Import Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark Theme Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans bg-dark text-primary;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-primary;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-card;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+}
+
+@layer components {
+  /* Button styles for dark theme */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300 inline-block text-center;
+  }
+
+  .btn-primary {
+    @apply bg-secondary text-white hover:bg-blue-500 hover:shadow-lg shadow-md;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-white hover:bg-emerald-500 hover:shadow-lg shadow-md;
+  }
+
+  /* Card styles for dark theme */
+  .card {
+    @apply bg-dark-card rounded-xl shadow-lg p-6 hover:shadow-xl transition-all duration-300 border border-dark-border;
+  }
+
+  /* Section styles */
+  .section-padding {
+    @apply py-16 md:py-20;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-center text-primary mb-12 relative;
+  }
+
+  .section-title::after {
+    content: '';
+    @apply absolute bottom-[-10px] left-1/2 transform -translate-x-1/2 w-16 h-1 bg-accent rounded-full;
+  }
+
+  /* Form styles for dark theme */
+  .form-input {
+    @apply w-full px-4 py-3 border border-dark-border rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent bg-dark-card text-primary placeholder-gray-500 transition-colors duration-300;
+  }
+
+  .form-textarea {
+    @apply form-input resize-none;
+  }
+
+  /* Navigation styles for dark theme */
+  .nav-link {
+    @apply font-semibold text-dark-text hover:text-primary transition-colors;
+  }
+}
+

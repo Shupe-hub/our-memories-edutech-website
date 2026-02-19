@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Memories EduTech (Pty) Ltd</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* Colors from logo: Navy blue, Orange, Teal */
+    :root {
+      --navy-blue: #001f3f;
+      --orange: #ff851b;
+      --teal: #39cccc;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--navy-blue);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      max-width: 200px;
+      height: auto;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    /* Hero Section */
+    #hero {
+      background-color: var(--teal);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    #hero h1 {
+      font-size: 2.5em;
+    }
+
+    #hero p {
+      font-size: 1.2em;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      color: var(--navy-blue);
+      border-bottom: 2px solid var(--orange);
+      padding-bottom: 10px;
+    }
+
+    /* Services List */
+    .service-category {
+      margin-bottom: 30px;
+    }
+
+    .service-category h3 {
+      color: var(--teal);
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    /* Contact Form */
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    input, textarea {
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: var(--orange);
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: var(--teal);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--navy-blue);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+
+      #hero {
+        padding: 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header with Logo and Navigation -->
+<header>
+  <img src="logo.png" alt="Our Memories EduTech Logo"> <!-- Replace 'logo.png' with your actual logo file path -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" style="background-color: var(--teal); color: white; text-align: center; padding: 100px 20px;">
+  <h1>Welcome to Our Memories EduTech (Pty) Ltd</h1>
+  <p>Transforming education through innovative technology solutions. Registered in South Africa (2026/102027/07).</p>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>Our Memories EduTech (Pty) Ltd is a private company based in Madeira Village, Limpopo, South Africa. Incorporated on February 4, 2026, we specialize in educational technology, offering unrestricted business activities as per our Memorandum of Incorporation.</p>
+  <p>Founder & Director: Shupe Daniel Mphofela</p>
+  <p>Address: Stand No 363 Madeira Village Ga Sekororo, Madeira Village, Limpopo, 0890</p>
+  <p>We aim to revolutionize learning with custom EduTech solutions for schools, students, and businesses.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="service-category">
+    <h3>Core IT / ICT Services</h3>
+    <h4>Software Development</h4>
+    <ul>
+      <li>Custom Web Application Development</li>
+      <li>Mobile App Development (Android & iOS)</li>
+      <li>Desktop Application Development</li>
+      <li>Enterprise Systems Development</li>
+      <li>API Development & Integration</li>
+      <li>System Maintenance & Support</li>
+    </ul>
+    <h4>Web Development & Digital Solutions</h4>
+    <ul>
+      <li>Website Design & Development</li>
+      <li>E-commerce Website Development</li>
+      <li>Content Management Systems (CMS)</li>
+      <li>Website Hosting & Domain Setup</li>
+      <li>Website Maintenance & Optimization</li>
+      <li>Web Portals & Dashboards</li>
+    </ul>
+    <h4>Mobile & Emerging Technologies</h4>
+    <ul>
+      <li>Cross-platform Mobile Apps</li>
+      <li>Progressive Web Apps (PWA)</li>
+      <li>Educational & Learning Apps</li>
+      <li>Business Productivity Apps</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Educational Technology (EduTech) Services</h3>
+    <ul>
+      <li>Learning Management Systems (LMS)</li>
+      <li>Online Assessment & Quiz Platforms</li>
+      <li>Digital Learning Content Development</li>
+      <li>E-Learning Platforms</li>
+      <li>Student & School Management Systems</li>
+      <li>Gamified Learning Applications</li>
+      <li>Parent & Learner Portals</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>IT Consulting & Support</h3>
+    <h4>IT Consulting</h4>
+    <ul>
+      <li>Digital Transformation Consulting</li>
+      <li>System Analysis & Design</li>
+      <li>IT Strategy & Planning</li>
+      <li>Software Architecture Design</li>
+      <li>Technology Advisory Services</li>
+    </ul>
+    <h4>IT Support & Maintenance</h4>
+    <ul>
+      <li>System Monitoring & Maintenance</li>
+      <li>Software Updates & Bug Fixes</li>
+      <li>Technical Support (Remote & On-site)</li>
+      <li>User Training & Documentation</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Data, Cloud & Security Services</h3>
+    <h4>Cloud & Hosting</h4>
+    <ul>
+      <li>Cloud Application Deployment</li>
+      <li>Server Setup & Management</li>
+      <li>Cloud Migration Services</li>
+      <li>Backup & Disaster Recovery Solutions</li>
+    </ul>
+    <h4>Cybersecurity & Data Protection</h4>
+    <ul>
+      <li>System Security Implementation</li>
+      <li>Data Protection & Privacy Solutions</li>
+      <li>User Access Control Systems</li>
+      <li>Secure Authentication Systems</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Database & Information Systems</h3>
+    <ul>
+      <li>Database Design & Development</li>
+      <li>Data Management Systems</li>
+      <li>System Integration & Automation</li>
+      <li>Reporting & Analytics Dashboards</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>UI/UX & Digital Design</h3>
+    <ul>
+      <li>UI/UX Design for Web & Mobile Apps</li>
+      <li>Wireframing & Prototyping</li>
+      <li>User Experience Optimization</li>
+      <li>Branding & Digital Identity Design</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Business & Enterprise Solutions</h3>
+    <ul>
+      <li>HR Management Systems</li>
+      <li>Payroll & Attendance Systems</li>
+      <li>Inventory & Asset Management Systems</li>
+      <li>Booking & Reservation Systems</li>
+      <li>CRM (Customer Relationship Management) Systems</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Digital Marketing & Online Presence (Optional but useful)</h3>
+    <ul>
+      <li>Website SEO Optimization</li>
+      <li>Digital Strategy Consulting</li>
+      <li>Technical Website Audits</li>
+      <li>Analytics & Performance Tracking</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Training & Capacity Building</h3>
+    <ul>
+      <li>Software & System Training</li>
+      <li>Coding & Digital Skills Training</li>
+      <li>ICT Training Workshops</li>
+      <li>Educational Technology Training</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Our Memories EduTech (Pty) Ltd. All rights reserved.</p>
+  <p>Registration Number: 2026/102027/07 | Address: Stand No 363 Madeira Village Ga Sekororo, Madeira Village, Limpopo, 0890</p>
+</footer>
+
+<!-- JavaScript for Form Submission (Simple Alert Example) -->
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+
+    if (name && email && message) {
+      alert(`Thank you, ${name}! Your message has been sent.`);
+      // In a real site, replace with actual form submission (e.g., via Fetch API to a server)
+      this.reset();
+    } else {
+      alert('Please fill in all fields.');
+    }
+  });
+</script>
+
+</body>
+</html>s
